@@ -1,0 +1,67 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Form</title>
+</head>
+<body>
+    <h1>Form</h1>
+        <form action="/submit" method="post">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="jane doe">
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+            <button type="button">None</button>
+
+            <p>
+                <label for="msg">Message</label> <br>
+                <textarea id="msg" name="msg" rows="5" cols="25"></textarea>
+            </p>
+
+            <p>
+                <label for="course">Course:</label>
+                <select id="course" name="course">
+                    <option value="">------Choose-----</option>
+                    <option value="bsit">BSIT</option>
+                    <option value="bscs">BSCS</option>
+                    <option value="bscpe">BSCpE</option>
+                </select>
+            </p>
+
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required minlength="2" maxlength="50">
+                <!-- <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+                <button type="button">None</button> -->
+
+                <p>
+                    <label for="age">Age (16 to 55): </label>
+                    <input type="number" id="age" name="age" min="1" max="55">
+                </p>
+
+                <hr>
+
+                <legend>Gender</legend>
+                <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <br><br><hr>
+
+                <label>Interests:</label> <br>
+                    <input type="checkbox" id="gaming" name="interest" value="gaming">
+                    <label for="gaming">Gaming</label> <br>
+                    <input type="checkbox" id="reading" name="interest" value="reading">
+                    <label for="reading">Reading</label> <br>
+                    <input type="checkbox" id="cooking" name="interest" value="cooking">
+                    <label for="cooking">Cooking</label>
+            </fieldset>
+        </form>
+</body>
+</html>
